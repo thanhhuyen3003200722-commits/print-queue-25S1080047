@@ -10,6 +10,8 @@ def gui_lenh_in(ma_sv, so_trang):
     for lenh in hang_doi:
         if lenh["ma_sv"] == ma_sv:
             return False
+    hang_doi.append({"ma_sv": ma_sv, "so_trang": so_trang})
+    return True
 
 
 def xem_hang_doi():
