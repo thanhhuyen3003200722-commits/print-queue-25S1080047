@@ -29,6 +29,10 @@ def in_tiep():
     lenh = hang_doi[0]
     if lenh["so_trang"] > giay_con:
         return None
+    da_in = hang_doi.pop(0)
+    giay_con -= da_in["so_trang"]
+    thanh_tien = da_in["so_trang"] * GIA_TRANG
+    return {"ma_sv": da_in["ma_sv"], "so_trang": da_in["so_trang"], "thanh_tien": thanh_tien}
 
 
 if __name__ == "__main__":
